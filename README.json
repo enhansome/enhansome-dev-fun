@@ -74,7 +74,7 @@
             "open_issues": 14,
             "owner": "kkuchta",
             "repo": "css-only-chat",
-            "stars": 6571,
+            "stars": 6572,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -95,7 +95,7 @@
             "open_issues": 31,
             "owner": "letsgetrandy",
             "repo": "DICSS",
-            "stars": 1346,
+            "stars": 1347,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -143,7 +143,7 @@
             "open_issues": 3,
             "owner": "TevvvB",
             "repo": "termagitchi",
-            "stars": 18,
+            "stars": 19,
             "topics": [
               "ai-agents",
               "claude-code",
@@ -267,10 +267,10 @@
             "language": "Java",
             "license": null,
             "last_commit": "2024-07-15T08:04:08Z",
-            "open_issues": 550,
+            "open_issues": 551,
             "owner": "EnterpriseQualityCoding",
             "repo": "FizzBuzzEnterpriseEdition",
-            "stars": 23953,
+            "stars": 23974,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -297,7 +297,7 @@
             "open_issues": 10,
             "owner": "kleampa",
             "repo": "not-paid",
-            "stars": 15693,
+            "stars": 15688,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -318,7 +318,7 @@
             "open_issues": 38,
             "owner": "aemkei",
             "repo": "jsfuck",
-            "stars": 8605,
+            "stars": 8606,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -335,7 +335,7 @@
             "id": 33821984,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2020-06-26T15:20:00Z",
+            "last_commit": "2026-12-30T19:26:47Z",
             "open_issues": 19,
             "owner": "tholman",
             "repo": "elevator.js",
@@ -357,10 +357,10 @@
             "language": "JavaScript",
             "license": null,
             "last_commit": "2026-01-29T13:44:33Z",
-            "open_issues": 418,
+            "open_issues": 417,
             "owner": "jezen",
             "repo": "is-thirteen",
-            "stars": 6177,
+            "stars": 6178,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -381,7 +381,7 @@
             "open_issues": 35,
             "owner": "mattdiamond",
             "repo": "fuckitjs",
-            "stars": 4181,
+            "stars": 4182,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -402,7 +402,7 @@
             "open_issues": 12,
             "owner": "tessalt",
             "repo": "echo-chamber-js",
-            "stars": 4098,
+            "stars": 4094,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -444,7 +444,7 @@
             "open_issues": 61,
             "owner": "madrobby",
             "repo": "vapor.js",
-            "stars": 1411,
+            "stars": 1408,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -507,7 +507,7 @@
             "open_issues": 6,
             "owner": "jlengstorf",
             "repo": "eslint-plugin-replyguy",
-            "stars": 418,
+            "stars": 417,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -599,7 +599,7 @@
             "open_issues": 4,
             "owner": "komlev",
             "repo": "sarcasm",
-            "stars": 120,
+            "stars": 119,
             "topics": [
               "sarcasm",
               "steroids"
@@ -723,7 +723,7 @@
             "open_issues": 12,
             "owner": "hugues-m",
             "repo": "phpunit-vw",
-            "stars": 1758,
+            "stars": 1757,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -821,7 +821,7 @@
             "open_issues": 0,
             "owner": "The-Compiler",
             "repo": "pytest-vw",
-            "stars": 135,
+            "stars": 134,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -985,7 +985,7 @@
             "open_issues": 5,
             "owner": "samshadwell",
             "repo": "TrumpScript",
-            "stars": 7575,
+            "stars": 7570,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1006,7 +1006,7 @@
             "open_issues": 73,
             "owner": "lhartikk",
             "repo": "ArnoldC",
-            "stars": 6884,
+            "stars": 6879,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1027,7 +1027,7 @@
             "open_issues": 26,
             "owner": "munificent",
             "repo": "vigil",
-            "stars": 3036,
+            "stars": 3039,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1048,7 +1048,7 @@
             "open_issues": 3,
             "owner": "rotoclone",
             "repo": "strategic-communication",
-            "stars": 312,
+            "stars": 311,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1160,7 +1160,7 @@
             "open_issues": 12,
             "owner": "tomdionysus",
             "repo": "foaas",
-            "stars": 3061,
+            "stars": 3059,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1181,7 +1181,7 @@
             "open_issues": 2,
             "owner": "sameerkumar18",
             "repo": "corporate-bs-generator-api",
-            "stars": 368,
+            "stars": 369,
             "topics": [
               "api",
               "bullshit",
@@ -1238,7 +1238,7 @@
             "open_issues": 15,
             "owner": "martenbjork",
             "repo": "github-xp",
-            "stars": 2653,
+            "stars": 2650,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1303,11 +1303,11 @@
             "id": 291137,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-29T17:09:44Z",
-            "open_issues": 116,
+            "last_commit": "2026-12-31T09:25:40Z",
+            "open_issues": 118,
             "owner": "ohmyzsh",
             "repo": "ohmyzsh",
-            "stars": 191065,
+            "stars": 191917,
             "topics": [
               "cli",
               "cli-app",
@@ -1340,11 +1340,11 @@
             "id": 1345495,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-12-01T09:30:47Z",
-            "open_issues": 15,
+            "last_commit": "2027-01-01T05:04:05Z",
+            "open_issues": 21,
             "owner": "svenstaro",
             "repo": "genact",
-            "stars": 12254,
+            "stars": 12344,
             "topics": [
               "cli",
               "fake",
@@ -1373,7 +1373,7 @@
             "open_issues": 21,
             "owner": "jayphelps",
             "repo": "git-blame-someone-else",
-            "stars": 11731,
+            "stars": 11743,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1394,7 +1394,7 @@
             "open_issues": 1,
             "owner": "bartobri",
             "repo": "no-more-secrets",
-            "stars": 7848,
+            "stars": 7857,
             "topics": [
               "effect",
               "hacker",
@@ -1422,7 +1422,7 @@
             "open_issues": 32,
             "owner": "busyloop",
             "repo": "lolcat",
-            "stars": 6602,
+            "stars": 6605,
             "topics": [
               "cli",
               "essentials"
@@ -1443,10 +1443,10 @@
             "language": "C",
             "license": "GPL-3.0",
             "last_commit": "2024-08-21T02:41:08Z",
-            "open_issues": 91,
+            "open_issues": 93,
             "owner": "abishekvashok",
             "repo": "cmatrix",
-            "stars": 5325,
+            "stars": 5349,
             "topics": [
               "c",
               "matrix",
@@ -1467,11 +1467,11 @@
             "id": 2499845,
             "language": "Ruby",
             "license": "LGPL-3.0",
-            "last_commit": "2026-10-29T21:16:03Z",
+            "last_commit": "2026-12-29T18:15:59Z",
             "open_issues": 39,
             "owner": "lolcommits",
             "repo": "lolcommits",
-            "stars": 4819,
+            "stars": 4817,
             "topics": [
               "git",
               "git-addons",
@@ -1495,10 +1495,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2024-06-11T23:15:48Z",
-            "open_issues": 37,
+            "open_issues": 38,
             "owner": "mtoyoda",
             "repo": "sl",
-            "stars": 3365,
+            "stars": 3378,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1519,7 +1519,7 @@
             "open_issues": 14,
             "owner": "pipeseroni",
             "repo": "pipes.sh",
-            "stars": 3060,
+            "stars": 3071,
             "topics": [
               "bash",
               "pipes-sh",
@@ -1545,7 +1545,7 @@
             "open_issues": 42,
             "owner": "mathiasbynens",
             "repo": "evil.sh",
-            "stars": 2204,
+            "stars": 2206,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1563,10 +1563,10 @@
             "language": "C++",
             "license": "GPL-3.0",
             "last_commit": "2023-09-27T07:13:58Z",
-            "open_issues": 23,
+            "open_issues": 25,
             "owner": "alexdantas",
             "repo": "nSnake",
-            "stars": 229,
+            "stars": 230,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1670,7 +1670,7 @@
             "open_issues": 0,
             "owner": "cbondurant",
             "repo": "sudont",
-            "stars": 19,
+            "stars": 20,
             "topics": [
               "joke",
               "sudo",
@@ -1797,10 +1797,10 @@
             "language": "Dockerfile",
             "license": "Apache-2.0",
             "last_commit": "2024-08-07T03:19:12Z",
-            "open_issues": 4734,
+            "open_issues": 4736,
             "owner": "kelseyhightower",
             "repo": "nocode",
-            "stars": 66247,
+            "stars": 66313,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1821,7 +1821,7 @@
             "open_issues": 23,
             "owner": "auchenberg",
             "repo": "volkswagen",
-            "stars": 15472,
+            "stars": 15473,
             "topics": [
               "cheat",
               "ci-server",
@@ -1850,7 +1850,7 @@
             "open_issues": 17,
             "owner": "nat-henderson",
             "repo": "terraform-provider-dominos",
-            "stars": 1182,
+            "stars": 1184,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1877,7 +1877,7 @@
             "open_issues": 220,
             "owner": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
             "repo": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
-            "stars": 10539,
+            "stars": 10532,
             "topics": [
               "e",
               "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
@@ -1898,10 +1898,10 @@
             "language": "C",
             "license": "GPL-3.0",
             "last_commit": "2026-04-01T05:03:09Z",
-            "open_issues": 60,
+            "open_issues": 61,
             "owner": "philipl",
             "repo": "pifs",
-            "stars": 7542,
+            "stars": 7539,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -1922,7 +1922,7 @@
             "open_issues": 4,
             "owner": "hugomd",
             "repo": "parrot.live",
-            "stars": 4506,
+            "stars": 4511,
             "topics": [
               "curl",
               "parrot",
@@ -1948,7 +1948,7 @@
             "open_issues": 0,
             "owner": "will",
             "repo": "slacktyping",
-            "stars": 1925,
+            "stars": 1922,
             "topics": []
           },
           "first_seen": "2026-08-28T23:25:03.998Z"
@@ -2024,7 +2024,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T12:15:56.354Z",
+    "last_updated": "2027-01-01T21:11:51.570Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome fun libs/packages/languages that have no real purpose but to make a developer chuckle.",
@@ -2033,10 +2033,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-08-28T08:55:30Z",
-      "open_issues": 2,
+      "open_issues": 3,
       "owner": "mislavcimpersak",
       "repo": "awesome-dev-fun",
-      "stars": 662,
+      "stars": 665,
       "topics": [
         "awesome",
         "fun",

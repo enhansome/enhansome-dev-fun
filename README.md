@@ -32,8 +32,8 @@ For now this is a really short list, so please contribute. Read [the guide](CONT
 
 ## CSS
 
-* [CSS-Only Chat](https://github.com/kkuchta/css-only-chat) ⭐ 6,571 | 🐛 14 | 🌐 Ruby | 📅 2023-09-08 - A truly monstrous async web chat using no JS whatsoever on the frontend.
-* [DICSS](https://github.com/letsgetrandy/DICSS) ⭐ 1,346 | 🐛 31 | 🌐 JavaScript | 📅 2015-12-18 - Directly injected CSS.
+* [CSS-Only Chat](https://github.com/kkuchta/css-only-chat) ⭐ 6,572 | 🐛 14 | 🌐 Ruby | 📅 2023-09-08 - A truly monstrous async web chat using no JS whatsoever on the frontend.
+* [DICSS](https://github.com/letsgetrandy/DICSS) ⭐ 1,347 | 🐛 31 | 🌐 JavaScript | 📅 2015-12-18 - Directly injected CSS.
 
 ## Elixir
 
@@ -42,7 +42,7 @@ For now this is a really short list, so please contribute. Read [the guide](CONT
 ## Golang
 
 * [gomatrix](https://github.com/GeertJohan/gomatrix) ⭐ 314 | 🐛 3 | 🌐 Go | 📅 2023-11-28 - Connect to The Matrix and display it's data streams in your terminal.
-* [termagitchi](https://github.com/TevvvB/termagitchi) ⭐ 18 | 🐛 3 | 🌐 Go | 📅 2026-11-24 - A gacha machine bolted to `git status`: every coding-agent session hatches its own ASCII creature, and the creature gets visibly sadder the longer you leave things uncommitted.
+* [termagitchi](https://github.com/TevvvB/termagitchi) ⭐ 19 | 🐛 3 | 🌐 Go | 📅 2026-11-24 - A gacha machine bolted to `git status`: every coding-agent session hatches its own ASCII creature, and the creature gets visibly sadder the longer you leave things uncommitted.
 * [codeometer](https://github.com/rafael-santiago/codeometer) ⭐ 9 | 🐛 0 | 🌐 Go | 📅 2020-07-16 - It measures your code in real world units of measurement also comparing the evaluated distance to famous places and monuments. Codeometer supports plain code files, zipped files and remote git repos. Doing all stuff as a straightforward command line tool or as a web tool through its embedded httpd (tls supported).
 
 ## Haskell
@@ -55,25 +55,25 @@ For now this is a really short list, so please contribute. Read [the guide](CONT
 
 ## Java
 
-* [FizzBuzzEnterpriseEdition](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition) ⭐ 23,953 | 🐛 550 | 🌐 Java | 📅 2024-07-15 - A no-nonsense implementation of FizzBuzz made by serious businessmen for serious business purposes.
+* [FizzBuzzEnterpriseEdition](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition) ⭐ 23,974 | 🐛 551 | 🌐 Java | 📅 2024-07-15 - A no-nonsense implementation of FizzBuzz made by serious businessmen for serious business purposes.
 
 ## JavaScript
 
-* [not-paid.js](https://github.com/kleampa/not-paid) ⭐ 15,693 | 🐛 10 | 🌐 JavaScript | 📅 2026-10-29 - Add opacity to the body tag and increase it every day until their site completely fades away. 💸
-* [jsFuck](https://github.com/aemkei/jsfuck) ⭐ 8,605 | 🐛 38 | 🌐 JavaScript | 📅 2025-03-10
-* [Elevator.js](https://github.com/tholman/elevator.js) ⭐ 6,633 | 🐛 19 | 🌐 JavaScript | 📅 2020-06-26 - Finally, a "back to top" button that behaves like a real elevator.
-* [is-thirteen](https://github.com/jezen/is-thirteen) ⭐ 6,177 | 🐛 418 | 🌐 JavaScript | 📅 2026-01-29 - Check if a number is equal to 13.
-* [FuckitJS](https://github.com/mattdiamond/fuckitjs) ⭐ 4,181 | 🐛 35 | 🌐 JavaScript | 📅 2023-07-01 - JavaScript Error Steamroller.
-* [Echochamber.js](https://github.com/tessalt/echo-chamber-js) ⭐ 4,098 | 🐛 12 | 🌐 JavaScript | 📅 2019-05-10 - Commenting without the comments - providing a single-sided user comments just stored in local storage.
+* [not-paid.js](https://github.com/kleampa/not-paid) ⭐ 15,688 | 🐛 10 | 🌐 JavaScript | 📅 2026-10-29 - Add opacity to the body tag and increase it every day until their site completely fades away. 💸
+* [jsFuck](https://github.com/aemkei/jsfuck) ⭐ 8,606 | 🐛 38 | 🌐 JavaScript | 📅 2025-03-10
+* [Elevator.js](https://github.com/tholman/elevator.js) ⭐ 6,633 | 🐛 19 | 🌐 JavaScript | 📅 2026-12-30 - Finally, a "back to top" button that behaves like a real elevator.
+* [is-thirteen](https://github.com/jezen/is-thirteen) ⭐ 6,178 | 🐛 417 | 🌐 JavaScript | 📅 2026-01-29 - Check if a number is equal to 13.
+* [FuckitJS](https://github.com/mattdiamond/fuckitjs) ⭐ 4,182 | 🐛 35 | 🌐 JavaScript | 📅 2023-07-01 - JavaScript Error Steamroller.
+* [Echochamber.js](https://github.com/tessalt/echo-chamber-js) ⭐ 4,094 | 🐛 12 | 🌐 JavaScript | 📅 2019-05-10 - Commenting without the comments - providing a single-sided user comments just stored in local storage.
 * [fartscroll.js](https://github.com/theonion/fartscroll.js) ⚠️ Archived - Everyone farts. And now your web pages can too.
-* [vapor.js](https://github.com/madrobby/vapor.js) ⭐ 1,411 | 🐛 61 | 🌐 JavaScript | 📅 2022-07-19 - The World's Smallest & Fastest JavaScript Library.
+* [vapor.js](https://github.com/madrobby/vapor.js) ⭐ 1,408 | 🐛 61 | 🌐 JavaScript | 📅 2022-07-19 - The World's Smallest & Fastest JavaScript Library.
 * [ComcastifyJS](https://github.com/theonion/comcastifyjs) ⚠️ Archived - Sometimes images just load too damned fast.
 * [fattest-cat](https://github.com/lexiross/fattest-cat) ⭐ 736 | 🐛 13 | 🌐 JavaScript | 📅 2023-09-25 - Script to find fattest cat currently up for adoption at SF SPCA.
-* [eslint-plugin-replyguy](https://github.com/jlengstorf/eslint-plugin-replyguy) ⭐ 418 | 🐛 6 | 🌐 JavaScript | 📅 2020-08-10 - The ESLint plugin you definitely didn’t ask for.
+* [eslint-plugin-replyguy](https://github.com/jlengstorf/eslint-plugin-replyguy) ⭐ 417 | 🐛 6 | 🌐 JavaScript | 📅 2020-08-10 - The ESLint plugin you definitely didn’t ask for.
 * [undefined-is-a-function](https://github.com/donavon/undefined-is-a-function) ⭐ 242 | 🐛 3 | 🌐 JavaScript | 📅 2020-12-16 - "undefined is not a function"? — It is now!
 * [Object.toSting()](https://github.com/teropa/to-sting) ⭐ 204 | 🐛 3 | 📅 2016-04-18 - Logs an image of Sting to the development console.
 * [Pettier](https://github.com/coleturner/pettier) ⭐ 162 | 🐛 0 | 🌐 JavaScript | 📅 2019-10-10 - Prettier config that randomizes options and arbitrarily switches between spaces and tabs 🙄
-* [Sarcasm](https://github.com/komlev/sarcasm) ⭐ 120 | 🐛 4 | 🌐 JavaScript | 📅 2019-01-25 - Sarcasm is easy-as-pie, batteries-included, non-opinionated, simple-to-get-started, lightweight, reliable, convenient, dead simple, user friendly, super-sonic, hipercharged, kick-ass JavaScript library on steroids.
+* [Sarcasm](https://github.com/komlev/sarcasm) ⭐ 119 | 🐛 4 | 🌐 JavaScript | 📅 2019-01-25 - Sarcasm is easy-as-pie, batteries-included, non-opinionated, simple-to-get-started, lightweight, reliable, convenient, dead simple, user friendly, super-sonic, hipercharged, kick-ass JavaScript library on steroids.
 * [Batonnet.js](https://github.com/BinaryBrain/Batonnet.js) ⭐ 16 | 🐛 0 | 🌐 JavaScript | 📅 2016-10-31 - Universal, intercultural and user-friendly way to display numbers.
 * [HTPL Compiler](https://github.com/roveroniandrea/HTPLcompiler) ⭐ 13 | 🐛 0 | 🌐 JavaScript | 📅 2021-03-26 - HTPL is a programming language based on HTML.
 * [cannot-even](https://github.com/blakek/cannot-even) ⭐ 12 | 🐛 1 | 🌐 JavaScript | 📅 2020-01-10 - A module that refuses to even.
@@ -86,14 +86,14 @@ For now this is a really short list, so please contribute. Read [the guide](CONT
 
 ## PHP
 
-* [Phpunit VW](https://github.com/hmlb/phpunit-vw) ⭐ 1,758 | 🐛 12 | 🌐 PHP | 📅 2018-01-31 - VW makes failing test cases succeed in continuous integration tools.
+* [Phpunit VW](https://github.com/hmlb/phpunit-vw) ⭐ 1,757 | 🐛 12 | 🌐 PHP | 📅 2018-01-31 - VW makes failing test cases succeed in continuous integration tools.
 * [Assert true](https://github.com/joubertredrat/assert-true) ⭐ 20 | 🐛 1 | 🌐 PHP | 📅 2026-01-28 - A lot of ways to you set your assert as true.
 
 ## Python
 
 * [gremllm](https://github.com/awwaiid/gremllm) ⭐ 645 | 🐛 0 | 🌐 Python | 📅 2025-07-19 - Always a good idea to add gremlins to your code in a modern fashion.
 * [Like-my-GF](https://github.com/cyandterry/Like-My-GF) ⭐ 403 | 🐛 8 | 🌐 Python | 📅 2019-10-07 - This is an auto-robot to like your girlfriend's post on Instagram.
-* [PyTest-VW](https://github.com/The-Compiler/pytest-vw) ⭐ 135 | 🐛 0 | 🌐 Python | 📅 2020-04-09 - VW makes failing test cases succeed in continuous integration tools.
+* [PyTest-VW](https://github.com/The-Compiler/pytest-vw) ⭐ 134 | 🐛 0 | 🌐 Python | 📅 2020-04-09 - VW makes failing test cases succeed in continuous integration tools.
 * [RoastBot](https://github.com/Tylersuard/RoastBot) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2026-02-14 - A chatbot that insults its user.
 * [ErrorFlow](https://github.com/SudoPseudo/ErrorFlow) ⭐ 9 | 🐛 0 | 🌐 Python | 📅 2020-09-08 - Lightweight version of TensorFlow with the same functionality: It never works and only outputs errors.
 * [Yell at the clouds MCP server](https://github.com/Tylersuard/yell_at_the_clouds_MCP_server) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2025-07-07 - Have suppressed rage? Want to let it out by screaming at the sky? Have your AI agent tell someone to do it for you!
@@ -109,17 +109,17 @@ For now this is a really short list, so please contribute. Read [the guide](CONT
 ## Esoteric languages
 
 * [TrumpScript](https://github.com/samshadwell/TrumpScript) ⚠️ Archived - Make Python great again.
-* [ArnoldC](https://github.com/lhartikk/ArnoldC) ⭐ 6,884 | 🐛 73 | 🌐 Scala | 📅 2024-01-31 - Arnold Schwarzenegger based programming language.
-* [Vigil](https://github.com/munificent/vigil) ⭐ 3,036 | 🐛 26 | 🌐 Python | 📅 2022-09-26 - Vigil, the eternal morally vigilant programming language.
-* [strategic-communication](https://github.com/rotoclone/strategic-communication) ⭐ 312 | 🐛 3 | 🌐 Rust | 📅 2020-12-20 - A best-of-breed language with a holistic approach to moving the needle.
+* [ArnoldC](https://github.com/lhartikk/ArnoldC) ⭐ 6,879 | 🐛 73 | 🌐 Scala | 📅 2024-01-31 - Arnold Schwarzenegger based programming language.
+* [Vigil](https://github.com/munificent/vigil) ⭐ 3,039 | 🐛 26 | 🌐 Python | 📅 2022-09-26 - Vigil, the eternal morally vigilant programming language.
+* [strategic-communication](https://github.com/rotoclone/strategic-communication) ⭐ 311 | 🐛 3 | 🌐 Rust | 📅 2020-12-20 - A best-of-breed language with a holistic approach to moving the needle.
 * [Spooky](https://github.com/ftripier/spookyc) ⭐ 152 | 🐛 3 | 🌐 OCaml | 📅 2018-11-09 - The Programming Language of Fear 🌚.
 * [Rockstar](https://github.com/dylanbeattie/rockstar) ⭐ 91 | 🐛 0 | 🌐 JavaScript | 📅 2021-12-15 - A dynamically typed computer programming language, designed for creating programs that are also song lyrics.
 * [OnlyToday](https://github.com/molnarmark/onlytoday) ⭐ 10 | 🐛 0 | 🌐 JavaScript | 📅 2018-02-28 - A date and time based programming language.
 
 ## SaaS
 
-* [Fuck off as a Service](https://github.com/tomdionysus/foaas) ⭐ 3,061 | 🐛 12 | 🌐 JavaScript | 📅 2024-11-20 - Provides a modern, RESTful, scalable solution to the common problem of telling people to fuck off.
-* [Corporate Bullshit/Buzzword Generator API](https://github.com/sameerkumar18/corporate-bs-generator-api) ⭐ 368 | 🐛 2 | 🌐 JavaScript | 📅 2023-04-13 - Corporate bullshit generator that randomly picks out phrases, which can help your application get ahead in an industry where spin, buzzwords and vagueness reign supreme.
+* [Fuck off as a Service](https://github.com/tomdionysus/foaas) ⭐ 3,059 | 🐛 12 | 🌐 JavaScript | 📅 2024-11-20 - Provides a modern, RESTful, scalable solution to the common problem of telling people to fuck off.
+* [Corporate Bullshit/Buzzword Generator API](https://github.com/sameerkumar18/corporate-bs-generator-api) ⭐ 369 | 🐛 2 | 🌐 JavaScript | 📅 2023-04-13 - Corporate bullshit generator that randomly picks out phrases, which can help your application get ahead in an industry where spin, buzzwords and vagueness reign supreme.
 * [eafd](https://github.com/doesdev/eafd) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2019-08-01 - When you just don't have the words. Snoop does. Vulgar audio generator (or not vulgar, just a 🦃)
 * ~~[Booleans as a Service](https://booleans.io/) - Create, read, update & delete boolean.~~
 * [/dev/null as a Service](https://devnull-as-a-service.com) - The first DaaS provider.
@@ -128,7 +128,7 @@ For now this is a really short list, so please contribute. Read [the guide](CONT
 
 ## Browser extensions
 
-* [Github XP](https://github.com/martenbjork/github-xp) ⭐ 2,653 | 🐛 15 | 📅 2025-11-01 - Microsoft + GitHub = ❤️. Make it official by giving your GitHub experience some Windows XP flair.
+* [Github XP](https://github.com/martenbjork/github-xp) ⭐ 2,650 | 🐛 15 | 📅 2025-11-01 - Microsoft + GitHub = ❤️. Make it official by giving your GitHub experience some Windows XP flair.
 * [Cloud to butt](https://github.com/panicsteve/cloud-to-butt) ⭐ 1,502 | 🐛 18 | 🌐 JavaScript | 📅 2024-02-19 - Chrome extension that replaces occurrences of 'the cloud' with 'my butt'.
 * [Outcognito Mode](https://github.com/hrldcpr/outcognito-mode) ⚠️ Archived - Incognito Mode for extroverts.
 * [NonAd Block](https://chrome.google.com/webstore/detail/nonad-block/mjdphmpknkepficogfmnfhabmlngggip?hl=en-US) - Blocks any content that is not an ad.
@@ -137,21 +137,21 @@ For now this is a really short list, so please contribute. Read [the guide](CONT
 
 ## CLI
 
-* [Chucknorris](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins#chucknorris) ⭐ 191,065 | 🐛 116 | 🌐 Shell | 📅 2026-11-29 - A Chuck Norris fortune plugin for ZSH.
-* [genact](https://github.com/svenstaro/genact) ⭐ 12,254 | 🐛 15 | 🌐 Rust | 📅 2026-12-01 - 🌀 A nonsense activity generator for your shell.
-* [git-blame-someone-else](https://github.com/jayphelps/git-blame-someone-else) ⭐ 11,731 | 🐛 21 | 🌐 Shell | 📅 2023-12-04 - Blame someone else for your bad code.
-* [No More Secrets](https://github.com/bartobri/no-more-secrets) ⭐ 7,848 | 🐛 1 | 🌐 C | 📅 2026-11-05 - A command line tool that recreates the famous data decryption effect seen in the 1992 movie Sneakers.
-* [lolcat](https://github.com/busyloop/lolcat) ⭐ 6,602 | 🐛 32 | 🌐 Ruby | 📅 2024-03-05 - Rainbows and unicorns!
-* [cmatrix](https://github.com/abishekvashok/cmatrix) ⭐ 5,325 | 🐛 91 | 🌐 C | 📅 2024-08-21 - Make it digital rain in your terminal like The Matrix.
-* [lolcommits](https://github.com/mroth/lolcommits) ⭐ 4,819 | 🐛 39 | 🌐 Ruby | 📅 2026-10-29 - Git-based selfies for software developers.
-* [sl](https://github.com/mtoyoda/sl) ⭐ 3,365 | 🐛 37 | 🌐 C | 📅 2024-06-11 - SL (Steam Locomotive) runs across your terminal when you type "sl" as you meant to type "ls".
-* [pipes.sh](https://github.com/pipeseroni/pipes.sh) ⭐ 3,060 | 🐛 14 | 🌐 Shell | 📅 2024-08-12 - Animated pipes terminal screensaver.
-* [evil.sh](https://github.com/mathiasbynens/evil.sh) ⭐ 2,204 | 🐛 42 | 🌐 Shell | 📅 2023-04-25 - Subtle and not-so-subtle shell tweaks that will slowly drive people insane.
-* [nSnake](https://github.com/alexdantas/nSnake) ⭐ 229 | 🐛 23 | 🌐 C++ | 📅 2023-09-27 - Snake game in terminal!
+* [Chucknorris](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins#chucknorris) ⭐ 191,917 | 🐛 118 | 🌐 Shell | 📅 2026-12-31 - A Chuck Norris fortune plugin for ZSH.
+* [genact](https://github.com/svenstaro/genact) ⭐ 12,344 | 🐛 21 | 🌐 Rust | 📅 2027-01-01 - 🌀 A nonsense activity generator for your shell.
+* [git-blame-someone-else](https://github.com/jayphelps/git-blame-someone-else) ⭐ 11,743 | 🐛 21 | 🌐 Shell | 📅 2023-12-04 - Blame someone else for your bad code.
+* [No More Secrets](https://github.com/bartobri/no-more-secrets) ⭐ 7,857 | 🐛 1 | 🌐 C | 📅 2026-11-05 - A command line tool that recreates the famous data decryption effect seen in the 1992 movie Sneakers.
+* [lolcat](https://github.com/busyloop/lolcat) ⭐ 6,605 | 🐛 32 | 🌐 Ruby | 📅 2024-03-05 - Rainbows and unicorns!
+* [cmatrix](https://github.com/abishekvashok/cmatrix) ⭐ 5,349 | 🐛 93 | 🌐 C | 📅 2024-08-21 - Make it digital rain in your terminal like The Matrix.
+* [lolcommits](https://github.com/mroth/lolcommits) ⭐ 4,817 | 🐛 39 | 🌐 Ruby | 📅 2026-12-29 - Git-based selfies for software developers.
+* [sl](https://github.com/mtoyoda/sl) ⭐ 3,378 | 🐛 38 | 🌐 C | 📅 2024-06-11 - SL (Steam Locomotive) runs across your terminal when you type "sl" as you meant to type "ls".
+* [pipes.sh](https://github.com/pipeseroni/pipes.sh) ⭐ 3,071 | 🐛 14 | 🌐 Shell | 📅 2024-08-12 - Animated pipes terminal screensaver.
+* [evil.sh](https://github.com/mathiasbynens/evil.sh) ⭐ 2,206 | 🐛 42 | 🌐 Shell | 📅 2023-04-25 - Subtle and not-so-subtle shell tweaks that will slowly drive people insane.
+* [nSnake](https://github.com/alexdantas/nSnake) ⭐ 230 | 🐛 25 | 🌐 C++ | 📅 2023-09-27 - Snake game in terminal!
 * [Sudo-Productivity](https://github.com/kyle8998/Sudo-Productivity) ⭐ 208 | 🐛 3 | 🌐 Shell | 📅 2018-02-16 - Boost your "productivity" to the max! A productivity suite made for slackers by slackers.
 * [Pong-command](https://github.com/kurehajime/pong-command) ⭐ 181 | 🐛 2 | 🌐 Go | 📅 2026-02-21 - Pong is Not Ping.
 * [Gosleap](https://github.com/koriroys/gosleap) ⭐ 23 | 🐛 0 | 🌐 Objective-C | 📅 2018-03-06 - Make Ryan Gosling jump across your screen.
-* [sudont](https://github.com/cbondurant/sudont) ⭐ 19 | 🐛 0 | 🌐 C | 📅 2018-01-05 - Grants superuser permission, then does nothing.
+* [sudont](https://github.com/cbondurant/sudont) ⭐ 20 | 🐛 0 | 🌐 C | 📅 2018-01-05 - Grants superuser permission, then does nothing.
 * [tra.sh](https://github.com/Indexerrowaty/tra.sh) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2024-04-05 - tra.sh in your terminal!
 * [Alice](https://github.com/susisu/alice) ⭐ 14 | 🐛 0 | 🌐 JavaScript | 📅 2016-03-07 - Alice sings when you mistakenly type al.
 * [fat](https://github.com/drummyfish/fat) ⭐ 8 | 🐛 0 | 🌐 C++ | 📅 2015-02-10 - Expand your files.
@@ -159,16 +159,16 @@ For now this is a really short list, so please contribute. Read [the guide](CONT
 
 ## DevOps
 
-* [No Code](https://github.com/kelseyhightower/nocode) ⭐ 66,247 | 🐛 4,734 | 🌐 Dockerfile | 📅 2024-08-07 - The best way to write secure and reliable applications. Write nothing; deploy nowhere.
-* [Volkswagen](https://github.com/auchenberg/volkswagen) ⭐ 15,472 | 🐛 23 | 🌐 JavaScript | 📅 2026-02-27 - 🙈 Volkswagen detects when your tests are being run in a CI server, and makes them pass.
-* [Terraform for Dominos](https://github.com/ndmckinley/terraform-provider-dominos) ⭐ 1,182 | 🐛 17 | 🌐 Go | 📅 2024-05-28 - The Terraform plugin for the Dominos Pizza provider.
+* [No Code](https://github.com/kelseyhightower/nocode) ⭐ 66,313 | 🐛 4,736 | 🌐 Dockerfile | 📅 2024-08-07 - The best way to write secure and reliable applications. Write nothing; deploy nowhere.
+* [Volkswagen](https://github.com/auchenberg/volkswagen) ⭐ 15,473 | 🐛 23 | 🌐 JavaScript | 📅 2026-02-27 - 🙈 Volkswagen detects when your tests are being run in a CI server, and makes them pass.
+* [Terraform for Dominos](https://github.com/ndmckinley/terraform-provider-dominos) ⭐ 1,184 | 🐛 17 | 🌐 Go | 📅 2024-05-28 - The Terraform plugin for the Dominos Pizza provider.
 
 ## Miscellaneous
 
 * [eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee](https://github.com/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee) ⚠️ Archived - eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee (archiveeeeeeeeeed).
-* [πfs](https://github.com/philipl/pifs) ⭐ 7,542 | 🐛 60 | 🌐 C | 📅 2026-04-01 - π contains every possible digit sequence in existence.  I'm sure your data is in there *somewhere*.
-* [parrot.live](https://github.com/hugomd/parrot.live) ⭐ 4,506 | 🐛 4 | 🌐 JavaScript | 📅 2026-01-17 - 🐦 Bringing animated parrots to terminals everywhere.
-* [Slack Typing](https://github.com/will/slacktyping) ⭐ 1,925 | 🐛 0 | 🌐 Ruby | 📅 2018-04-27 - A very good program that makes it so it says I'm typing when anyone else is typing.
+* [πfs](https://github.com/philipl/pifs) ⭐ 7,539 | 🐛 61 | 🌐 C | 📅 2026-04-01 - π contains every possible digit sequence in existence.  I'm sure your data is in there *somewhere*.
+* [parrot.live](https://github.com/hugomd/parrot.live) ⭐ 4,511 | 🐛 4 | 🌐 JavaScript | 📅 2026-01-17 - 🐦 Bringing animated parrots to terminals everywhere.
+* [Slack Typing](https://github.com/will/slacktyping) ⭐ 1,922 | 🐛 0 | 🌐 Ruby | 📅 2018-04-27 - A very good program that makes it so it says I'm typing when anyone else is typing.
 * [quinedb](https://github.com/gfredericks/quinedb) ⭐ 578 | 🐛 5 | 🌐 Shell | 📅 2017-07-29 - A quine that is also a key-value store.  Breaking down the walls between code and data.
 * [Filefile](https://github.com/cobyism/Filefile) ⭐ 77 | 🐛 5 | 📅 2022-08-16 - File to keep track of all the files you have in your repo that end in "file" eg. [Filefile](Filefile).
 * [Shrugapillar.js](https://github.com/memeguild/shrugapillar) ⭐ 15 | 🐛 0 | 🌐 JavaScript | 📅 2016-08-31 - A library for generating shrugapillars.
@@ -177,4 +177,4 @@ For now this is a really short list, so please contribute. Read [the guide](CONT
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
